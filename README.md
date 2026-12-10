@@ -35,7 +35,7 @@ REGRAS
 - Não corta textos que excedam o limite dos campos.
 
 O cadastro deve permanecer aberto para conferência. Fechar ou sair sem salvar
-pode descartar os dados; a automação não salva por decisão do usuário.
+pode descartar os dados; a automação não salva automaticamente.
 
 DIAGNÓSTICO
 python main.py --inspecionar
