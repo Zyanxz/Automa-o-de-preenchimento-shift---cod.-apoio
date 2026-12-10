@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "verificacoes": [
+    "mapeamento XML",
+    "driver Playwright",
+    "interface Tkinter",
+    "modulo de preenchimento"
+  ],
+  "chrome_real_testado": false
+}

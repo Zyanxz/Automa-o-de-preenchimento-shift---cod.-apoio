@@ -1,0 +1,29 @@
+SHIFT — SUB EXAMES
+
+1. Abra ShiftSubExames.exe.
+2. Clique em Selecionar XML e escolha o arquivo de modelos.
+3. Deixe o cadastro de exame de apoio aberto no Chrome de automação (porta 9222).
+4. Selecione o exame na parte superior da página pelo Mnemônico.
+5. Use Conferir exame do Chrome para gerar a prévia.
+6. Use Preencher e incluir — sem salvar para preencher os Sub exames.
+
+O aplicativo não abre outra página do Chrome, não modifica o cabeçalho
+nem aciona Salvar. Ele pode clicar no botão de inclusão dos Sub exames.
+Tipo resultado é sempre Alfanumérico. O campo de referência é ignorado.
+Tipo do texto é sempre Resultado. Multiplicador permanece manual.
+Material recebe o mesmo valor de Cód. material.
+
+O executável inclui Python e Playwright; não é preciso instalar Python
+na máquina de destino. Google Chrome deve estar instalado e acessível
+pela porta de depuração 9222. Uma janela comum do Chrome sem essa
+configuração não permite a conexão.
+
+Os arquivos de prévia ficam na pasta arquivo ao lado do executável;
+os registros ficam em logs. Mantenha o executável em uma pasta gravável.
+
+Testes de inclusão foram realizados em formulário local simulado.
+A validação no Shift real continua pendente.
+
+Após confirmar cada inclusão na grade, clica em control_47 para limpar
+os campos de Sub exames, inclusive após o último item. Se o botão estiver ausente, oculto ou desabilitado, continua normalmente
+sem limpeza. Se o botão for clicado e não limpar, interrompe a execução. Nunca aciona Salvar.

@@ -1,0 +1,50 @@
+SHIFT — SUB EXAMES — PACOTE PARA WINDOWS 64 BITS
+
+REQUISITOS
+- Windows 10 ou 11 de 64 bits.
+- Google Chrome instalado.
+- Acesso ao Shift e ao XML de modelos.
+- Não é necessário instalar Python ou Playwright.
+
+COMO USAR EM OUTRO COMPUTADOR
+1. Extraia TODO o ZIP para uma pasta onde você possa gravar arquivos,
+   como Documentos\ShiftSubExames. Não execute diretamente dentro do ZIP.
+2. Dê dois cliques em Abrir-Chrome-Shift.cmd.
+   Ele abre o Chrome com um perfil próprio para a automação e porta local 9222.
+   Na primeira vez, faça login no Shift nessa janela.
+3. Nessa mesma janela, abra Cadastro de exame de apoio e selecione o exame.
+   Deixe o Mnemônico superior preenchido e prepare a tela para edição.
+4. Abra ShiftSubExames.exe.
+5. Clique em Selecionar XML e escolha o XML disponível nesse computador.
+   O XML não está incluído neste pacote.
+6. Use Conferir exame do Chrome para conferir o exame selecionado.
+7. Use Preencher e incluir — sem salvar.
+8. Confira os Sub exames na página. O programa NÃO aciona Salvar.
+
+COMPORTAMENTO
+- Atua somente em Sub exames; apenas lê o Mnemônico superior.
+- Mnemônico: idExame.idItemDeExame.idResultado.idValor, usando os IDs do XML.
+- Descrição: atributo Nome de Resultado.
+- Cód. material e Material: primeira parte de CodExmApoio, antes de |.
+- Tipo resultado: Alfanumérico. Tipo do texto: Resultado.
+- Unidade: UnidadeDeMedida de Resultado.
+- Campo de referência: ignorado. Multiplicador: manual.
+- Após a inclusão, usa control_47 para limpar quando disponível.
+  Se estiver ausente, oculto ou desabilitado, continua sem limpar.
+- Não renumera nem altera linhas que já estejam na grade.
+
+ARQUIVOS LOCAIS
+O aplicativo cria as pastas arquivo e logs ao lado do executável.
+Não copie essas pastas ao compartilhar o programa: elas podem conter dados
+dos exames utilizados. Envie o ZIP original deste pacote.
+O login e o perfil de Chrome são próprios de cada computador.
+
+SE NÃO CONECTAR
+Use a janela aberta por Abrir-Chrome-Shift.cmd; uma janela comum do Chrome
+não necessariamente permite automação. Deixe somente um cadastro de exame
+de apoio aberto nessa janela. Não abra várias cópias do programa ao mesmo tempo.
+
+VALIDAÇÃO
+17 testes automatizados e autoteste do executável aprovados no computador
+de origem. As seleções Alfanumérico e Resultado foram verificadas no Shift.
+O funcionamento completo deve ser conferido no computador de destino.
